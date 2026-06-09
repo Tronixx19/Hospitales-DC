@@ -1,1 +1,15 @@
+# Base de datos
 indicadores_rem20_20260525.csv
+*.csv
+
+# Entorno Virtual
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuraciones locales de Visual Studio Code
+.vscode/
