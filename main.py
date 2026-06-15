@@ -92,9 +92,9 @@ df = df.sort_values(["ESTABLECIMIENTO", "AREA_FUNCIONAL", "FECHA"])
 # ==================================================
 # 3. CREACIÓN DE 12 LAGS (ESTACIONALIDAD COMPLETA)
 # ==================================================
-print("Generando variables históricas (Lags 1 a 12)...")
+print("Generando variables históricas (Lags 1 a 36)...")
 
-for lag in range(1, 13):
+for lag in range(1, 37):
     df[f"LAG_{lag}"] = (
         df.groupby(["ESTABLECIMIENTO", "AREA_FUNCIONAL"])["DIAS_CAMAS_OCUPADAS"]
         .shift(lag)
